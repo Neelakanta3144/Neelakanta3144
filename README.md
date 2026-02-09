@@ -12,7 +12,10 @@ Hi there 👋, I’m Neelakanta Sapare<br><br>I’m an aspiring AI / Machine Lea
 ![](https://nirzak-streak-stats.vercel.app/?user=Neelakanta3144&theme=dark&hide_border=false)<br/>
 ![](https://github-readme-stats.vercel.app/api/top-langs/?username=Neelakanta3144&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
 
+
 ---
 [![](https://visitcount.itsvg.in/api?id=Neelakanta3144&icon=0&color=0)](https://visitcount.itsvg.in)
+
+![Profile view counter on GitHub](https://komarev.com/ghpvc/?username=Neelakanta3144)
 
 <!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
